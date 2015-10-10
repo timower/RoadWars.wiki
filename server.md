@@ -8,6 +8,7 @@ de server luisterd op poort 4444 voor JSON packeten.
 een request ziet er zo uit:
 
 `{'req': '<request type>', ....}`
+
 request type kan zijn:
 * login
 * maak account aan
@@ -17,7 +18,9 @@ request type kan zijn:
 ### response:
 
 een response ziet er zo uit:
+
 `{'res': '<response code>', ...}`
+
 een response code kan zijn:
 * OK
 * ERR
