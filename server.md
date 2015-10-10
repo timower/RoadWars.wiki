@@ -1,11 +1,11 @@
 de server is geschreven in python 3.
 
+# Server
 de server luisterd op poort 4444 voor JSON packeten.
 
 ### request:
 
 een request ziet er zo uit:
-# Server
 
 `{'req': '<request type>', ....}`
 request type kan zijn:
